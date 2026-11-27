@@ -1,0 +1,64 @@
+/* ForgeHub Quick View Product Modal — Admin Styles (WCAG 2.1 AA) */
+.wpfh-qv-admin-wrap {
+	max-width: 980px;
+}
+
+.wpfh-qv-admin-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	margin: 12px 0 20px;
+	padding: 18px 22px;
+	background: #0f172a;
+	color: #f8fafc;
+	border-radius: 10px;
+}
+
+.wpfh-qv-admin-header h1 {
+	color: #ffffff;
+	margin: 0 0 4px;
+	font-size: 22px;
+	font-weight: 700;
+}
+
+.wpfh-qv-admin-sub {
+	margin: 0;
+	color: #cbd5e1;
+	font-size: 13.5px;
+}
+
+.wpfh-qv-version-pill {
+	background: #1e293b;
+	color: #fb923c;
+	border: 1px solid #fb923c;
+	padding: 6px 12px;
+	border-radius: 999px;
+	font-weight: 600;
+	font-size: 12.5px;
+	white-space: nowrap;
+}
+
+.wpfh-qv-admin-card {
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 20px 24px;
+	margin-bottom: 18px;
+}
+
+.wpfh-qv-admin-card h2 {
+	margin-top: 0;
+	color: #0f172a;
+}
+
+.wpfh-qv-calm-footer {
+	margin-top: 10px;
+	color: #475569;
+	font-size: 13px;
+}
+
+.wpfh-qv-calm-footer a {
+	color: #1d4ed8;
+	font-weight: 600;
+}
