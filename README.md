@@ -29,6 +29,14 @@ Add a lightweight AJAX Quick View button and accessible product preview modal to
 | Custom button placement (overlay pill, before/after button, after title) | — | Yes |
 | Priority Support | — | Yes |
 
+---
+
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub Quick View Product Modal WordPress Admin Settings" width="100%" />
+</p>
+
 ## Installation
 
 1. Download the latest `forgehub-quick-view-free.zip` from [GitHub Releases](https://github.com/WpForgeHub/forgehub-quick-view/releases).
@@ -39,3 +47,11 @@ Add a lightweight AJAX Quick View button and accessible product preview modal to
 
 - Product Page & Pro: https://wpforgehub.com/product/quick-view/
 - Support: support@wpforgehub.com
+
+---
+
+## 🔗 Links & Resources
+
+- **Plugin Page:** [https://wpforgehub.com/product/quick-view/](https://wpforgehub.com/product/quick-view/)
+- **Documentation & Help:** [wpforgehub.com/docs](https://wpforgehub.com/docs/)
+- **More Free WordPress Plugins:** [wpforgehub.com](https://wpforgehub.com/#products)
